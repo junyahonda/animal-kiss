@@ -11,4 +11,6 @@ The Pages workflow checks pull requests and publishes the `site/` directory from
 
 ## Photos
 
-The bundled photos are from [Pexels](https://www.pexels.com/license/): [rabbit](https://www.pexels.com/photo/326012/), [panda](https://www.pexels.com/photo/3608263/), [lemurs](https://www.pexels.com/photo/133459/), [tiger](https://www.pexels.com/photo/145939/), [puppies](https://www.pexels.com/photo/1108099/), [cat](https://www.pexels.com/photo/1170986/), [bird](https://www.pexels.com/photo/70069/), and [lion](https://www.pexels.com/photo/247502/). [Dog CEO](https://dog.ceo/dog-api/) and [The Cat API](https://thecatapi.com/) add more photos when available; a bundled photo is always ready as a fallback.
+The app shuffles 50 bundled zoo and aquarium animals, with no repeats until the next shuffle. See [photo credits](site/photo-credits.html) for the Wikimedia Commons sources and licenses.
+
+After an online visit, the service worker keeps the app shell available on an offline reload. If a photo can't load, the app asks you to reconnect and resumes when you're back online.
