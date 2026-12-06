@@ -212,7 +212,7 @@ figcaption {
   text-align: center;
 }
 
-.hint span { color: var(--berry); font-size: 22px; line-height: 1; }
+.hint-icon { color: var(--berry); font-size: 22px; line-height: 1; }
 
 .footer {
   display: flex;
@@ -226,6 +226,55 @@ figcaption {
 }
 
 .footer span { width: 20px; height: 1px; background: var(--line); }
+.footer a, .credits a { color: var(--berry); }
+
+.credits {
+  width: min(100%, 760px);
+  margin-inline: auto;
+  padding: 20px;
+}
+
+.credits li { margin-block: .65em; }
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .playground {
+    width: min(100%, 900px);
+    padding: max(7px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+      max(7px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+
+  .masthead { padding-bottom: 5px; }
+  .brand img { width: 28px; height: 28px; }
+  .tally { min-height: 28px; }
+
+  .playground main {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-rows: 1fr auto 1fr;
+    grid-template-areas: ". photo" "intro photo" "hint photo";
+    column-gap: 16px;
+    align-items: center;
+  }
+
+  .intro { grid-area: intro; padding: 0; }
+  .intro h1 { font-size: clamp(29px, 6vw, 49px); }
+  .intro h1 em { display: block; }
+  .intro p { font-size: 13px; }
+  .postcard { grid-area: photo; padding: 6px; }
+
+  .animal {
+    height: calc(100vh - 126px);
+    height: calc(100svh - 126px);
+    max-height: 370px;
+  }
+
+  figcaption { min-height: 38px; padding: 4px 8px 1px; }
+  .animal-name { margin-top: 1px; font-size: 18px; }
+  .field-mark { width: 28px; height: 28px; font-size: 16px; flex: none; }
+  .hint { grid-area: hint; align-self: start; margin: 6px 0 0; font-size: 12px; }
+  .kiss { width: min(24%, 96px); }
+  .footer { padding-top: 5px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .kiss, .animal-photo { animation: none; }
