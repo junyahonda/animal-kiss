@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff7ec">
+  <meta name="description" content="Give a furry, fuzzy, or feathered friend a little smooch.">
+  <title>Animal Kiss — A little love for the wild</title>
+  <link rel="icon" href="./kiss.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="playground">
+    <header class="masthead">
+      <div class="brand"><img src="./kiss.svg" alt="" width="34" height="34">Animal Kiss</div>
+      <div class="tally" role="status"><span aria-hidden="true">♥</span> <span id="tally">0 kisses</span></div>
+    </header>
+
+    <main>
+      <div class="intro">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> A LITTLE LOVE FOR THE WILD <span aria-hidden="true">✦</span></p>
+        <h1>Smooch a <em>critter.</em></h1>
+        <p>Give a little kiss, meet a new friend.</p>
+      </div>
+
+      <figure class="postcard">
+        <button class="animal" id="animal" type="button" aria-label="Loading your first animal" aria-disabled="true">
+          <span class="loading-note" id="loading-note" aria-hidden="true">Finding a little friend…</span>
+          <span class="photo-tag" aria-hidden="true"><span></span> WILD ENCOUNTER</span>
+          <img class="kiss" id="kiss" src="./kiss.svg" alt="" aria-hidden="true" hidden>
+        </button>
+        <figcaption>
+          <div>
+            <div class="caption-label">SAY HELLO TO</div>
+            <div class="animal-name" id="animal-name" aria-live="polite">Your next friend</div>
+          </div>
+          <span class="field-mark" aria-hidden="true">✦</span>
+        </figcaption>
+      </figure>
+
+      <p class="hint"><span aria-hidden="true">♡</span> Tap anywhere on the photo to kiss.</p>
+      <noscript><p class="hint">Turn on JavaScript to meet the animals.</p></noscript>
+    </main>
+
+    <footer class="footer"><span></span> ALL SMOOCHES, NO SLOBBER <span></span></footer>
+  </div>
+</body>
+</html>
