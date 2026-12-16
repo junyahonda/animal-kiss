@@ -1,8 +1,8 @@
 const CACHE_PREFIX = 'animal-kiss-shell-';
-const CACHE_NAME = CACHE_PREFIX + '1';
+const CACHE_NAME = CACHE_PREFIX + '2';
 const base = new URL(self.registration.scope);
 const shell = new Map(
-  ['index.html', 'styles.css', 'app.js', 'photo-deck.js', 'kiss.svg', 'photo-credits.html']
+  ['index.html', 'styles.css', 'app.js', 'photo-deck.js', 'kiss.svg', 'photo-credits.html', 'privacy.html']
     .map((path) => {
       const url = new URL(path, base);
       return [url.pathname, url.href];
